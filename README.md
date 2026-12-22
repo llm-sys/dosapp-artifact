@@ -2,7 +2,7 @@
 
 DoSA++ screens each key with one dot product. Four queries share candidates and rerank them with all heads.
 
-[Paper](https://www.alphaxiv.org/abs/2612.dosa-plus-plus-sparse-attention) · [BibTeX](#citation) · [Setup](SETUP.md) · [Implementation](implementation/) · [Serving](serving_bench/) · [Kernel benchmark](kernel_bench/) · [Quality](quality_bench/)
+[Paper](https://www.alphaxiv.org/abs/2612.dosa-plus-plus-sparse-attention) · [Setup](SETUP.md) · [Implementation](implementation/) · [Serving](serving_bench/) · [Kernel benchmark](kernel_bench/) · [Quality](quality_bench/) · [BibTeX](#citation) 
 
 ## Quick start
 
@@ -34,17 +34,6 @@ See `$WORK/report/ruler_pairs.csv` for task scores and `recall_means.csv` for re
 
 Run [`./run.sh report`](report/) to build figures and tables from your measurements in `$WORK`.
 
-## Citation
-
-```bibtex
-@misc{2612.dosa-plus-plus-sparse-attention,
-  title = {{DoSA++}: One Query, One Scan for Sparse Attention},
-  author = {Taosong Fang and Zhixin Pan and Fanxu Meng},
-  year = {2026},
-  publisher = {alphaXiv},
-  url = {https://www.alphaxiv.org/abs/2612.dosa-plus-plus-sparse-attention},
-}
-```
 
 ## Paper figures
 
@@ -59,3 +48,16 @@ Run [`./run.sh report`](report/) to build figures and tables from your measureme
 ### Figure 6 · Retrieval fidelity
 
 ![Set recall and mass recall relative to native DSA](assets/fig6_context_recall.png)
+
+
+## Citation
+
+```bibtex
+@misc{2612.dosa-plus-plus-sparse-attention,
+  title = {{DoSA++}: One Query, One Scan for Sparse Attention},
+  author = {Taosong Fang and Zhixin Pan and Fanxu Meng},
+  year = {2026},
+  publisher = {alphaXiv},
+  url = {https://www.alphaxiv.org/abs/2612.dosa-plus-plus-sparse-attention},
+}
+```
