@@ -2,7 +2,7 @@
 
 DoSA++ screens each key with one dot product. Four queries share candidates and rerank them with all heads.
 
-[Setup](SETUP.md) · [Implementation](implementation/) · [Serving](serving_bench/) · [Kernel benchmark](kernel_bench/) · [Quality](quality_bench/)
+[Paper](https://www.alphaxiv.org/abs/2612.dosa-plus-plus-sparse-attention) · [BibTeX](#citation) · [Setup](SETUP.md) · [Implementation](implementation/) · [Serving](serving_bench/) · [Kernel benchmark](kernel_bench/) · [Quality](quality_bench/)
 
 ## Quick start
 
@@ -33,6 +33,18 @@ See `$WORK/report/ruler_pairs.csv` for task scores and `recall_means.csv` for re
 | Budget ablation | `./run.sh ablation` | `ablation_scores.csv` |
 
 Run [`./run.sh report`](report/) to build figures and tables from your measurements in `$WORK`.
+
+## Citation
+
+```bibtex
+@misc{2612.dosa-plus-plus-sparse-attention,
+  title = {{DoSA++}: One Query, One Scan for Sparse Attention},
+  author = {Taosong Fang and Zhixin Pan and Fanxu Meng},
+  year = {2026},
+  publisher = {alphaXiv},
+  url = {https://www.alphaxiv.org/abs/2612.dosa-plus-plus-sparse-attention},
+}
+```
 
 ## Paper figures
 
