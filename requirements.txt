@@ -1,0 +1,4 @@
+matplotlib>=3.8
+numpy>=1.26
+requests>=2.31
+ninja>=1.11
